@@ -1,3 +1,5 @@
+package LogicaExercicios;
+
 import java.util.Scanner;
 
 public class Switch {
